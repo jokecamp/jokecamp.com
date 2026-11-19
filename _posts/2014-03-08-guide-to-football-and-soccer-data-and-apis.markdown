@@ -54,6 +54,7 @@ Jump to a specific source:
   - [fantasysportnet.com](#fantasysportnet)
   - [Goalserve.com](#goalserve)
   - [Soccer's API](#soccersapi)
+  - [OddsRelay](#oddsrelay)
 - Other Websites
   - [footballsquads.co.uk](#footballsquads.co.uk)
   - [Rec.Sport.Soccer Statistics Foundation (RSSSF)](#rsssf)
@@ -895,6 +896,11 @@ The service covers live scores for cups, football leagues, and intenational matc
 You can check [here](https://apifootball.com/documentation/) the API comprehensive and very easy to use [documentation](https://apifootball.com/documentation/)
 
 Their prices range from $25 for the european plan to $50 for worldwide plan. [Here](https://apifootball.com/) is  the complete [list](https://apifootball.com/) of prices and features.
+
+<a name="oddsrelay"></a>
+#### OddsRelay
+
+[OddsRelay](https://oddsrelay.io) is a REST API of odds from 250+ bookmakers live in the UK & Ireland and 20 more regions, pre-match and in-play, with historical odds as their own product. In the UK & Ireland bet365 is included, and each price also comes beside the lay on Betfair, Smarkets and Matchbook with the liquidity available. Football is one of the sports it covers. Replies are JSON from one keyed API, with a public OpenAPI file and Python and JavaScript clients. Paid plans, and a Free plan of 50,000 tokens for 14 days on sign-up. Docs: https://oddsrelay.io/docs
 
 <a name="other"></a>
 ###  Other Websites
