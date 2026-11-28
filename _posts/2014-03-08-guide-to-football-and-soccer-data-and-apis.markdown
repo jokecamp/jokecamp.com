@@ -54,6 +54,7 @@ Jump to a specific source:
   - [fantasysportnet.com](#fantasysportnet)
   - [Goalserve.com](#goalserve)
   - [Soccer's API](#soccersapi)
+  - [PinnFeed](#pinnfeed) (odds)
 - Other Websites
   - [footballsquads.co.uk](#footballsquads.co.uk)
   - [Rec.Sport.Soccer Statistics Foundation (RSSSF)](#rsssf)
@@ -895,6 +896,11 @@ The service covers live scores for cups, football leagues, and intenational matc
 You can check [here](https://apifootball.com/documentation/) the API comprehensive and very easy to use [documentation](https://apifootball.com/documentation/)
 
 Their prices range from $25 for the european plan to $50 for worldwide plan. [Here](https://apifootball.com/) is  the complete [list](https://apifootball.com/) of prices and features.
+
+<a name="pinnfeed"></a>
+#### PinnFeed
+
+[PinnFeed](https://pinnfeed.io) is a self-serve API for real-time Pinnacle odds, prematch and live, football included: 1X2, handicaps and totals, with alternative lines and periods. Odds come as normalized REST snapshots or a WebSocket stream of price changes, with no-vig fair odds (the bookmaker margin removed) and closing-line history, which is handy for models and closing-line value (CLV) checks. There is also an MCP server to query the odds from ChatGPT or Claude. A Free plan gives REST access with a 30-second delay; the Pre + Live WebSocket plan is from $139/mo. Docs: <https://pinnfeed.io/docs>
 
 <a name="other"></a>
 ###  Other Websites
