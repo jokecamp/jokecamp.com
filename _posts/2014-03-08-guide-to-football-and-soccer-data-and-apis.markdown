@@ -38,6 +38,7 @@ Jump to a specific source:
   - [betlines ninja API](#betlinesNinja) (RESTful API on Mashape)
   - [API-Football](#apifootball)
   - [ScoreBat Video API](#scorebat)
+  - [SportScore API](#sportscore) (RESTful API, OpenAPI)
 - Commercial APIs
   - [football-api.com](#footballapi)
   - [CrowdScores and FastestLiveScores API](#CrowdScores)
@@ -269,6 +270,17 @@ Curl Example:
 ```
 curl 'https://footballcharts-backend.onrender.com/api/v1/leagues/premier/table/?season=2026-2027' \
    -H 'X-API-Key: YOUR_FREE_KEY'
+```
+
+<a name="sportscore"></a>
+### SportScore API
+
+[SportScore API](https://sportscore.com/developers/) is a free REST API for live scores, fixtures, results, standings, top scorers, line-ups, head-to-head and player data. Next to the big European leagues it has leagues such as Brazil's Serie A and Mexico's Liga MX, and it also covers basketball, tennis and cricket. No API key and no sign-up, CORS is open, and there is an [OpenAPI file](https://sportscore.com/developers/openapi.yaml). Free with a visible "Powered by SportScore" link, about 10,000 requests a day per IP address, no guaranteed uptime.
+
+Curl Example:
+
+```
+curl 'https://sportscore.com/api/v1/standings/?sport=football&competition=english-premier-league'
 ```
 
 <a name="commerical"></a>
